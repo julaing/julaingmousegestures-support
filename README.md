@@ -22,3 +22,6 @@ Please open an Issue and include:
 - OS
 - Steps to reproduce
 - Error logs (if available)
+
+Bug reports / requests: Please open an Issue
+Issues: https://github.com/julaing/julaingmousegestures-support/issues

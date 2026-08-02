@@ -1,4 +1,5 @@
 A simple mouse gesture extension. Perform gestures by right-clicking and dragging, and customize gesture actions in the Options page.
+https://addons.mozilla.org/en-US/firefox/addon/julaingmousegestures/
 
 ## Compatibility / Support
 - Tested on: Firefox 147.0 (Stable / Windows)
